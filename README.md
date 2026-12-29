@@ -6,7 +6,7 @@ How much soil, compost or mulch a raised bed, a round bed or a pot takes, and ho
 ?- pack_install(garden_volume).
 ?- use_module(library(garden_volume)).
 ?- bed_litres(2.4, 1.2, 30, L), bags(L, 50, N).
-L = 864.0, N = 18.
+L = 863.9999999999999, N = 18.
 ```
 
 Every exported predicate is documented in the source with PlDoc. Run the
